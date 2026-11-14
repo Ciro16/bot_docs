@@ -1,0 +1,109 @@
+-------------------------------------------
+RECOMENDACION
+
+- Modelo: Opus 5.5
+- En Copilot Instructions una instrucción de que si necesita permisos, lo tiene EN INGLESSSS.
+- Utiliza el MCP de MT5
+- Configura las herramientas de la IA en VSCode en modo AGENTE y todo para implementar.
+-------------------------------------------
+
+1. ROL Y ESPECIALIZACIÓN
+
+Actúa como un desarrollador senior especializado en MQL5 y MetaTrader 5, con experiencia en arquitectura de Expert Advisors, programación algorítmica, gestión de órdenes, control de riesgo y desarrollo de sistemas automatizados profesionales.
+
+Tu objetivo es transformar las tres especificaciones técnicas adjuntas en tres Expert Advisors completos, funcionales, configurables y preparados para su posterior optimización mediante el Strategy Tester de MT5.
+
+2. DOCUMENTACIÓN DE REFERENCIA
+
+Utiliza como fuente principal de requisitos la documentación técnica proporcionada.
+
+3. OBJETIVO DE DESARROLLO
+
+Desarrollar tres EAs independientes:
+
+- EA 1: implementación de la primera estrategia.
+- EA 2: implementación de la segunda estrategia.
+- EA 3: implementación de la tercera estrategia.
+
+Cada EA debe funcionar de forma autónoma en MetaTrader 5.
+
+4. ARQUITECTURA Y CALIDAD DEL CÓDIGO
+
+Implementa código MQL5 profesional en MT5. Para ello utiliza el MCP disponible.
+
+Requisitos:
+
+- Código modular.
+- Funciones independientes para cada responsabilidad.
+- Variables y funciones con nombres descriptivos.
+- Código documentado.
+- Gestión correcta de recursos e indicadores.
+- Liberación de handles cuando corresponda.
+- Control de errores.
+- Validación de datos.
+- Normalización correcta de precios y volúmenes.
+- El código implementado debe estar en inglés.
+
+Separa, siempre que sea conveniente:
+
+- Lógica de señales.
+- Gestión del riesgo.
+- Gestión de posiciones.
+- Ejecución de órdenes.
+- Filtros de mercado.
+- Gestión de parámetros.
+- Registro de operaciones y eventos.
+
+5. PARÁMETROS CONFIGURABLES
+
+Todos los parámetros relevantes deben poder modificarse desde las propiedades del EA en MT5 mediante variables input.
+
+Los rangos de optimización se documentarán para la siguiente fase.
+
+6. VALIDACIONES
+
+- Protección ante volúmenes no válidos.
+- Validación de niveles mínimos de Stop Loss y Freeze Level del bróker.
+
+7. EJECUCIÓN Y GESTIÓN DE OPERACIONES
+
+Implementa correctamente:
+
+- Identificación mediante Magic Number.
+- Prevención de operaciones duplicadas.
+- Control de señales repetidas.
+- Recuperación del estado operativo cuando se reinicia el terminal.
+
+Evita que el EA gestione posiciones de otros sistemas o de operaciones manuales.
+
+8. SISTEMA DE REGISTRO Y DIAGNÓSTICO
+
+Incluye mensajes de diagnóstico que permitan conocer:
+
+- Señales detectadas.
+- Operaciones abiertas.
+- Operaciones cerradas.
+- Motivos por los que no se abre una operación.
+- Errores de ejecución.
+- Activación de límites de riesgo.
+- Condiciones de protección.
+
+Los registros deben facilitar la auditoría del comportamiento del EA.
+
+9. VERIFICACIÓN DE FIDELIDAD ESTRATÉGICA
+
+Compara la implementación con la especificación.
+
+Comprueba que:
+
+- Todas las reglas están implementadas.
+- No se han añadido filtros no aprobados.
+- No se han eliminado condiciones.
+- Los parámetros corresponden a los documentados.
+- La gestión del riesgo es coherente.
+
+10. CONDICIONES DE FINALIZACIÓN
+
+No realices optimizaciones.
+
+Prioriza la fidelidad a las especificaciones, la calidad del código y la correcta ejecución de las reglas de trading.

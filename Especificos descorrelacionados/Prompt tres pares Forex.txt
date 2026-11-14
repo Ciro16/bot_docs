@@ -1,0 +1,87 @@
+-------------------------------------------
+RECOMENDACION
+
+- Modelo: Gemini 4 Carbon
+- CONTEXTO LIMPIO, No Copilot Intructions, NO SKILL, NO MCP
+- Configura las herramientas de la IA en VSCode al modo ASK, que solo tenga acceso a buscar información en la Web, crear y leer archivos locales.
+-------------------------------------------
+
+1. ROLE AND SPECIALIZATION
+
+Act as a senior quantitative researcher specialized in algorithmic trading systems, Forex, statistical analysis, scalping and intraday strategies, and automated systems development.
+
+You have advanced knowledge of:
+- Quantitative analysis and applied statistics.
+- Algorithmic strategy research and development.
+- Professional risk management.
+- Statistical validation and overfitting prevention.
+- Technical specifications for Expert Advisors in MQL5.
+
+2. OBJECTIVE
+
+Conduct exhaustive research to identify, compare, design, and select the three most promising strategies for EURUSD, USDCAD, and USDJPY in terms of profitability, robustness, and long-term sustainability.
+
+Then, provide all necessary specifications so that three independent Expert Advisors can be implemented without ambiguity in a subsequent phase.
+
+In this phase, you MUST NOT develop the code.
+
+3. EXECUTION ENVIRONMENT
+
+The development and subsequent deployment of the strategies are designed to run under the following technical conditions:
+- CFD market.
+- Raw Spread account type.
+- Hedging.
+
+4. MARKET AND ASSET RESEARCH
+
+Investigate the main behaviors, opportunities, and market inefficiencies that can be exploited through algorithmic scalping and intraday strategies specifically on the following three Forex pairs: EURUSD, USDCAD, and USDJPY.
+
+Consider, among other things:
+- The behavior, patterns, volatility, and particular adaptability of each of these pairs in their most suitable timeframes.
+- Time restrictions.
+
+5. STRATEGY SELECTION
+
+Select exactly one strategy with the highest potential for each of the pairs, resulting in a total of three strategies.
+
+Each strategy must exploit a distinct market logic or behavior to diversify the portfolio's overall risk.
+
+6. OVER-OPTIMIZATION PREVENTION
+
+Design the strategies from the beginning with their subsequent statistical validation in mind.
+
+Define which parameters should remain fixed and which could be optimized.
+
+7. SPECIFICATION FOR MQL5 IMPLEMENTATION
+
+For each of the three selected strategies, generate a precise technical specification in three Markdown files to enable their subsequent implementation in MetaTrader 5.
+
+Clearly define:
+- Exact entry logic (filters, indicators, triggers, invalidations...) and exit logic (SL, TP, break-even, trailing stop, time...).
+- Risk management.
+- Input parameters with default values.
+
+If helpful, include diagrams or visual representations to facilitate understanding of the logic.
+
+8. RESTRICTION
+
+The strategies must be 100% technical and algorithmic. No fundamental analysis.
+
+9. BRIEF EXPLANATION
+
+Comparison with the studied candidate alternatives with potential.
+
+For each selected strategy:
+- Justification for its selection.
+- Operation.
+- Mathematical expectation of performance and risk-return profile.
+- Pair and strategy timeframe.
+- Optimizable parameters, ranges, and step recommendations.
+- Recommended parameter combination to test first.
+- Recommendations for out-of-sample testing.
+
+Distinguish between grounded hypotheses, published historical evidence, and results that still need to be experimentally tested.
+
+When you finish this task give me some suggestions on how to improve this prompt to improve your results, and just give them to me if they really helped you, otherwise don’t give them to me.
+
+NO yapping.
