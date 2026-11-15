@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "metaeditor": {
+      "type": "http",
+      "url": "http://127.0.0.1:22345/mcp",
+      "headers": {
+        "Authorization": "Bearer Urwbs2Cs4ainB6gbKAvoA5QDjnmYj+yEXUClyRRY2j"
+      }
+    },
+    "terminal": {
+      "type": "http",
+      "url": "http://127.0.0.1:22346/mcp",
+      "headers": {
+        "Authorization": "Bearer MJ4tySzLYzqYtOH+ZDNw9oozpVAXyyKSQMM1oAyvNz"
+      }
+    }
+  }
+}

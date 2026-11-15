@@ -209,5 +209,3 @@ $$\text{LotsRaw} = \frac{\text{RiskMoney}}{\text{LossPerLot}}$$
 | `InpPullbackZoneSD` | `double` | `0.35` | **Optimizable** | `0.15 : 0.10 : 0.65` | Max distance above/below AVWAP (in `VWAP_SD`) to qualify pullback |
 | `InpSL_ATR_Mult` | `double` | `0.80` | **Optimizable** | `0.50 : 0.15 : 1.25` | ATR(14) buffer added beyond 3-bar pullback extreme for SL |
 | `InpTP_R_Mult` | `double` | `1.60` | **Optimizable** | `1.20 : 0.20 : 2.20` | Reward-to-Risk target multiple (`R`) |
-
-**Degrees-of-Freedom Summary**: `3` optimizable parameters (`6 x 6 x 6 = 216` total grid combinations), minimizing curve-fitting risk across multi-year M5 tick datasets.
