@@ -330,21 +330,3 @@ To keep realized losses strictly bounded at `InpRiskPerTradePct` ($r\%$) of `Bas
    - Implement `OnTester()` returning a composite robustness score rather than raw Net Profit:
      $$\text{Score} = \begin{cases} 0, & \text{if } N_{\text{trades}} < 150 \text{ or } PF < 1.15 \text{ or } DD_{\max} > 12\% \\ \text{RecoveryFactor} \times \sqrt{N_{\text{trades}}} \times R^2_{\text{equity}} \times (1 - \text{Top5TradeShare}), & \text{otherwise} \end{cases}$$
    *(Penalizes thin sample sizes, non-linear equity curves, and outlier-dependent profits).*
-
----
-
-## 9. Statistical Validation & Anti-Overfitting Protocol
-
-Before live/demo forward deployment in MT5 Strategy Tester (**"Every tick based on real ticks"** mode ONLY, with realistic variable spread + commission enabled):
-
-1. **Data Partitioning (Minimum 8–10 Years Real-Tick History, e.g., 2016–2026):**
-   - **In-Sample / Walk-Forward Window (75%):** Rolling Anchored/Unanchored Walk-Forward Analysis (WFA) using **24-month In-Sample (IS) / 6-month Out-of-Sample (OOS)** windows.
-   - **Untouched Holdout Vault (Final 25%):** Never touched during design or WFA selection; evaluated **exactly once** at the end.
-2. **Parameter Plateau Requirement (Neighborhood Stability):**
-   - A parameter tuple $\theta^*$ is accepted **only if** at least **80%** of its immediate $\pm 1$-step neighbors across all 4 dimensions achieve $PF > 1.15$ and positive Sharpe. Isolated profit peaks are rejected unconditionally.
-3. **Cross-Asset Structural Invariance:**
-   - The **exact same logic** (differing only in symbol-intrinsic `InpMaxSpreadPoints`) must be net profitable on **both** `EURUSD` and `GBPUSD` OOS without symbol-specific rule patches.
-4. **Deflated Sharpe Ratio (DSR) & Selection Bias Correction:**
-   - Adjust OOS Sharpe Ratio for total trials $M \le 720$ following Bailey & López de Prado (2014); require $\text{DSR} > 0.95$ ($p < 0.05$).
-5. **Monte Carlo Stress Suite (1,000 Permutations):**
-   - Trade sequence resampling + 10% random trade skip + random extra execution slippage $\mathcal{U}(0, 0.4\text{ pips})$ per side: require 95th-percentile Max Drawdown $\le 1.5 \times$ baseline Max Drawdown and 5th-percentile Profit Factor $> 1.10$.

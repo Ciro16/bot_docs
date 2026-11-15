@@ -1,11 +1,3 @@
--------------------------------------------
-RECOMENDACION
-
-- Modelo: Gemini 4 Carbon
-- CONTEXTO LIMPIO, No Copilot Intructions, NO SKILL, NO MCP
-- Configura las herramientas de la IA en VSCode al modo ASK, que solo tenga acceso a buscar información en la Web, crear y leer archivos locales.
--------------------------------------------
-
 1. ROLE AND SPECIALIZATION
 
 Act as a senior quantitative researcher specialized in algorithmic trading systems, Forex, statistical analysis, scalping and intraday strategies, and automated systems development.
@@ -29,7 +21,6 @@ In this phase, you MUST NOT develop the code.
 
 The development and subsequent deployment of the strategies are designed to run under the following technical conditions:
 - CFD market.
-- Raw Spread account type.
 - Hedging.
 
 4. MARKET AND ASSET RESEARCH
