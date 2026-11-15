@@ -197,7 +197,7 @@ $$\text{LotsRaw} = \frac{\text{RiskMoney}}{\text{LossPerLot}}$$
 
 | Parameter Name | MQL5 Type | Default | Role | Optimization Range (`Start : Step : Stop`) | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `InpMagicNumber` | `ulong` | `100105` | Fixed | — | Unique EA identifier for Hedging isolation |
+| `InpMagicNumber` | `ulong` | `1001` | Fixed | — | Unique EA identifier for Hedging isolation |
 | `InpRiskPerTradePct` | `double` | `0.50` | Fixed | — | Equity risk per trade (%) including commission |
 | `InpCommissionRTPerLot` | `double` | `7.00` | Fixed | — | Round-turn broker raw commission per 1.0 lot (account currency) |
 | `InpMaxDailyLossPct` | `double` | `2.00` | Fixed | — | Daily equity loss circuit breaker (%) |
